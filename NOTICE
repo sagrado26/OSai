@@ -1,0 +1,31 @@
+gAIOS — NOTICE / attribution
+============================
+
+gAIOS is the work of Alireza Rezvani (© 2026), MIT-licensed (see LICENSE). It is
+inspired by Nate Herk's AIS-OS starter kit and his frameworks, credited below.
+
+Credits & inspiration
+---------------------
+- gAIOS is inspired by Nate Herk's AIS-OS starter kit and his work on AI
+  operating systems — the conceptual frameworks below originated with him.
+- "The Three Ms of AI"™ and "The Four Cs of an AIOS"™ are Nate Herk's frameworks
+  and trademarks; they are credited here as inspiration (see
+  references/3ms-framework.md). The names remain his.
+
+Additions in gAIOS
+------------------
+The following layers extend the base kit and are the work of Alireza Rezvani,
+provided under the MIT License (see LICENSE):
+- WAT (Workflows · Agents · Tools) execution model wired into CLAUDE.md
+- The "Operating discipline" behavioral guidelines (generalized from Karpathy's
+  CLAUDE.md coding guidelines)
+- The second-brain wiki (raw → wiki loop + tools/wiki_lint.py), inspired by
+  BuildGreatProducts/SimpleBrain
+- The autoresearch experiment harness (tools/experiment_log.py + the forecast
+  example), inspired by karpathy/autoresearch
+- The dynamic-workflows pattern and example workflows
+- The deterministic tools in tools/ and the brand-kit templates in brand-assets/
+
+Third-party inspiration credited above retains its own authors/licenses. The
+gAIOS implementation — the original layers listed in this section — is the work
+of Alireza Rezvani and is covered by LICENSE.
